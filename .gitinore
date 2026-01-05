@@ -12,7 +12,8 @@ Given Data/
 
 # CSV files inside task folders
 Task 1/*.csv
-Task 2/*.csv
+Task 2 - Predictions/*
+!Task 2 - Predictions/final_predictions.csv
 
 # =====================================
 # Predictions / outputs (generated)
