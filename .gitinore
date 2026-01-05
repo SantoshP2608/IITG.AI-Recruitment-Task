@@ -1,0 +1,35 @@
+# =====================================
+# Python / Jupyter
+# =====================================
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# =====================================
+# Raw datasets (DO NOT UPLOAD)
+# =====================================
+Given Data/
+
+# CSV files inside task folders
+Task 1/*.csv
+Task 2/*.csv
+
+# =====================================
+# Predictions / outputs (generated)
+# =====================================
+Task 2 - Predictions/
+
+# Any prediction files anywhere
+*Predictions*.csv
+
+# =====================================
+# Environment files
+# =====================================
+venv/
+.env/
+
+# =====================================
+# OS junk
+# =====================================
+Thumbs.db
+.DS_Store
